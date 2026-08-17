@@ -39,13 +39,13 @@ function Navbar() {
         </ul>
       </div>
       <div className="navbar-icons ">
-        <a href="#d" className="mr-4">
+        <a href="#search" className="mr-4">
           <i className="fas fa-search"></i>
         </a>
-        <a href="#d" className="mr-4">
+        <a href="#user" className="mr-4">
           <i className="fas fa-user"></i>
         </a>
-        <a href="#d" className="mr-4">
+        <a href="#cart" className="mr-4">
           <i className="fas fa-shopping-cart"></i>
         </a>
       </div>
