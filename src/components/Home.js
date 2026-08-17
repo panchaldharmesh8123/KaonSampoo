@@ -25,10 +25,10 @@ const Home = () => {
             <img class="d-block w-100 " src={imgurl} alt="First slide" />
           </div>
           <div class="carousel-item">
-            <img class="d-block w-100 " src={imgurl1} alt="Second slide" />
+            <img class="d-block w-100 " src={imgurl1} alt="Second slide" loading="lazy" />
           </div>
           <div class="carousel-item">
-            <img class="d-block w-100" src={imgurl2} alt="Third slide" />
+            <img class="d-block w-100" src={imgurl2} alt="Third slide" loading="lazy" />
           </div>
         </div>
         <a
