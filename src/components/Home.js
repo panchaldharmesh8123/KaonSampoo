@@ -22,13 +22,13 @@ const Home = () => {
         </ol>
         <div class="carousel-inner">
           <div class="carousel-item active">
-            <img class="d-block w-100 " src={imgurl} alt="First slide" />
+            <img class="d-block w-100 " src={imgurl} alt="First slide" loading="lazy" />
           </div>
           <div class="carousel-item">
-            <img class="d-block w-100 " src={imgurl1} alt="Second slide" />
+            <img class="d-block w-100 " src={imgurl1} alt="Second slide" loading="lazy" />
           </div>
           <div class="carousel-item">
-            <img class="d-block w-100" src={imgurl2} alt="Third slide" />
+            <img class="d-block w-100" src={imgurl2} alt="Third slide" loading="lazy" />
           </div>
         </div>
         <a
