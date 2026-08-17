@@ -15,38 +15,45 @@ const media = () => {
           className="four-grid-cells"
           src={imgmed}
           alt="Northern Winter"
+          loading="lazy"
         />
 
         <img
           src={imgmed1}
           alt="Shining Stars"
+          loading="lazy"
         />
 
         <img
           className="wide-"
           src={imgmed2}
           alt="A River Flowing"
+          loading="lazy"
         />
 
         <img
           src={imgmed3}
           alt="A cloudy Mountain "
+          loading="lazy"
         />
 
         <img
           src={imgmed4}
           alt="A Winter Rainbow "
+          loading="lazy"
         />
 
         <img
           className="wide-"
           src={imgmed5}
           alt="A Clean Mountain Lake"
+          loading="lazy"
         />
 
         <img
           src={imgmed6}
           alt="Shining Stars "
+          loading="lazy"
         />
       </div>
     </div>
