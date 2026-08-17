@@ -7,7 +7,7 @@ import imgmed4 from "../images/m5.jpeg";
 import imgmed5 from "../images/m6.jpeg";
 import imgmed6 from "../images/2.jpeg";
 
-const media = () => {
+const Media = () => {
   return (
     <div>
       <div className="gallery" id="media">
@@ -53,4 +53,4 @@ const media = () => {
   );
 };
 
-export default media;
+export default Media;
