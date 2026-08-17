@@ -13,6 +13,93 @@ import imgurl10 from "../images/cyst.jpeg";
 import imgurl11 from "../images/blutox.jpeg";
 import imgurl12 from "../images/agn.jpeg";
 
+const products = [
+  {
+    id: 1,
+    img: imgurl3,
+    alt: "Product 3",
+    title: "Keratin bote-x keratin ",
+    details: ["Mini kit 100 ml", "₹2450 "]
+  },
+  {
+    id: 2,
+    img: imgurl8,
+    alt: "Product 3",
+    title: "Clarifying shampoo",
+    details: ["250 ml", "₹500 "]
+  },
+  {
+    id: 3,
+    img: imgurl9,
+    alt: "Product 3",
+    title: "Clarifying shampoo ",
+    details: ["1000 ml", "₹1000 "]
+  },
+  {
+    id: 4,
+    img: imgurl1,
+    alt: "Product 1",
+    title: "Keratin bote-x treatment",
+    details: ["250 ml", "₹3100 "]
+  },
+  {
+    id: 5,
+    img: imgurl2,
+    alt: "Product 2",
+    title: "Keratin bote-x hair treatment",
+    details: ["1000 ml", "₹10,000 "]
+  },
+  {
+    id: 6,
+    img: imgurl7,
+    alt: "Product 3",
+    title: "Moisturizing conditioner",
+    details: ["250 ml", "₹700 "]
+  },
+  {
+    id: 7,
+    img: imgurl5,
+    alt: "Product 3",
+    title: "Moisturizing shampoo",
+    details: ["250 ml", "₹750 "]
+  },
+  {
+    id: 8,
+    img: imgurl6,
+    alt: "Product 3",
+    title: "Moisturizing shampoo",
+    details: ["1000 ml", "₹2000 "]
+  },
+  {
+    id: 9,
+    img: imgurl4,
+    alt: "Product 3",
+    title: "Moisturizing conditioner ",
+    details: ["1000 ml", "₹2000 "]
+  },
+  {
+    id: 10,
+    img: imgurl10,
+    alt: "Product 3",
+    title: "CYSTEINE hair treatment ",
+    details: ["1000 ml", "₹26,000 "]
+  },
+  {
+    id: 11,
+    img: imgurl11,
+    alt: "Product 3",
+    title: "BLUETOX hair repair treatment",
+    details: ["1000 ml", "₹15,000 "]
+  },
+  {
+    id: 12,
+    img: imgurl12,
+    alt: "Product 3",
+    title: "Argan hair Mask ",
+    details: ["200 ml ", "₹850 ", "500ml", "₹1650"]
+  }
+];
+
 const ProductGride = () => {
   return (
     <>
@@ -20,119 +107,19 @@ const ProductGride = () => {
         <h2>Best Seller</h2>
         <h3>Browse the collection of our new products.</h3>
       </div>
-      <div class="product-grid">
-        <div class="product-item">
-          <img src={imgurl3} alt="Product 3" />
-          <h3>Keratin bote-x keratin </h3>
-          <div className="paraprod">
-            <p>Mini kit 100 ml</p>
-            <p>₹2450 </p>
+      <div className="product-grid">
+        {products.map((product) => (
+          <div className="product-item" key={product.id}>
+            <img src={product.img} alt={product.alt} />
+            <h3>{product.title}</h3>
+            <div className="paraprod">
+              {product.details.map((detail, index) => (
+                <p key={index}>{detail}</p>
+              ))}
+            </div>
+            <button className="prodbtn">Buy Now</button>
           </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-        <div class="product-item">
-          <img src={imgurl8} alt="Product 3" />
-          <h3>Clarifying shampoo</h3>
-          <div className="paraprod">
-            <p>250 ml</p>
-            <p>₹500 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-        <div class="product-item">
-          <img src={imgurl9} alt="Product 3" />
-          <h3>Clarifying shampoo </h3>
-          <div className="paraprod">
-            <p>1000 ml</p>
-            <p>₹1000 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-        <div class="product-item">
-          <img src={imgurl1} alt="Product 1" />
-          <h3>Keratin bote-x treatment</h3>
-          <div className="paraprod">
-            <p>250 ml</p>
-            <p>₹3100 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-        <div class="product-item">
-          <img src={imgurl2} alt="Product 2" />
-          <h3>Keratin bote-x hair treatment</h3>
-          <div className="paraprod">
-            <p>1000 ml</p>
-            <p>₹10,000 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-
-        <div class="product-item">
-          <img src={imgurl7} alt="Product 3" />
-          <h3>Moisturizing conditioner</h3>
-          <div className="paraprod">
-            <p>250 ml</p>
-            <p>₹700 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-        <div class="product-item">
-          <img src={imgurl5} alt="Product 3" />
-          <h3>Moisturizing shampoo</h3>
-          <div className="paraprod">
-            <p>250 ml</p>
-            <p>₹750 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-        <div class="product-item">
-          <img src={imgurl6} alt="Product 3" />
-          <h3>Moisturizing shampoo</h3>
-          <div className="paraprod">
-            <p>1000 ml</p>
-            <p>₹2000 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-        <div class="product-item">
-          <img src={imgurl4} alt="Product 3" />
-          <h3>Moisturizing conditioner </h3>
-          <div className="paraprod">
-            <p>1000 ml</p>
-            <p>₹2000 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-
-        <div class="product-item">
-          <img src={imgurl10} alt="Product 3" />
-          <h3>CYSTEINE hair treatment </h3>
-          <div className="paraprod">
-            <p>1000 ml</p>
-            <p>₹26,000 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-        <div class="product-item">
-          <img src={imgurl11} alt="Product 3" />
-          <h3>BLUETOX hair repair treatment</h3>
-          <div className="paraprod">
-            <p>1000 ml</p>
-            <p>₹15,000 </p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
-        <div class="product-item">
-          <img src={imgurl12} alt="Product 3" />
-          <h3>Argan hair Mask </h3>
-          <div className="paraprod">
-            <p>200 ml </p>
-            <p>₹850 </p>
-            <p>500ml</p>
-            <p>₹1650</p>
-          </div>
-          <button className="prodbtn">Buy Now</button>
-        </div>
+        ))}
       </div>
     </>
   );
