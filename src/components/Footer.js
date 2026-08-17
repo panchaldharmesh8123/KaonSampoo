@@ -54,12 +54,16 @@ const Footer = () => {
               <a
                 href="https://www.instagram.com/kaonprofessional?igsh=MWp3YjY1eXdibzMzZQ=="
                 className="social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 <i className="bx bxl-instagram-alt"></i>
               </a>
               <a
                 href="https://www.facebook.com/share/1H2CryquPi/"
                 className="social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 <i className="bx bxl-facebook-circle"></i>
               </a>
@@ -70,6 +74,8 @@ const Footer = () => {
           href="https://wa.me/message/YOGUP5HF3AHNL1"
           id="fixedWhatsAppIcon"
           className="wow zoomIn"
+          target="_blank"
+          rel="noopener noreferrer"
         >
           <i className="bx bxl-whatsapp"></i>
         </a>
