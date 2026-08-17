@@ -1,6 +1,6 @@
 import React from 'react'
 
-const aboutus = () => {
+const AboutUs = () => {
   return (
     <div>
     <div className='aboutus' id='about'>
@@ -16,4 +16,4 @@ const aboutus = () => {
   )
 }
 
-export default aboutus
+export default AboutUs

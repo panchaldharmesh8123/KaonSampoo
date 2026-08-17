@@ -1,5 +1,5 @@
 import React from "react";
-const content = () => {
+const Content = () => {
   return (
     <>
        <div class="container-content" id="contact">
@@ -15,4 +15,4 @@ const content = () => {
   );
 };
 
-export default content;
+export default Content;
