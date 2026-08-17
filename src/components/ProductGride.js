@@ -20,8 +20,8 @@ const ProductGride = () => {
         <h2>Best Seller</h2>
         <h3>Browse the collection of our new products.</h3>
       </div>
-      <div class="product-grid">
-        <div class="product-item">
+      <div className="product-grid">
+        <div className="product-item">
           <img src={imgurl3} alt="Product 3" />
           <h3>Keratin bote-x keratin </h3>
           <div className="paraprod">
@@ -30,7 +30,7 @@ const ProductGride = () => {
           </div>
           <button className="prodbtn">Buy Now</button>
         </div>
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl8} alt="Product 3" />
           <h3>Clarifying shampoo</h3>
           <div className="paraprod">
@@ -39,7 +39,7 @@ const ProductGride = () => {
           </div>
           <button className="prodbtn">Buy Now</button>
         </div>
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl9} alt="Product 3" />
           <h3>Clarifying shampoo </h3>
           <div className="paraprod">
@@ -48,7 +48,7 @@ const ProductGride = () => {
           </div>
           <button className="prodbtn">Buy Now</button>
         </div>
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl1} alt="Product 1" />
           <h3>Keratin bote-x treatment</h3>
           <div className="paraprod">
@@ -57,7 +57,7 @@ const ProductGride = () => {
           </div>
           <button className="prodbtn">Buy Now</button>
         </div>
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl2} alt="Product 2" />
           <h3>Keratin bote-x hair treatment</h3>
           <div className="paraprod">
@@ -67,7 +67,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
 
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl7} alt="Product 3" />
           <h3>Moisturizing conditioner</h3>
           <div className="paraprod">
@@ -76,7 +76,7 @@ const ProductGride = () => {
           </div>
           <button className="prodbtn">Buy Now</button>
         </div>
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl5} alt="Product 3" />
           <h3>Moisturizing shampoo</h3>
           <div className="paraprod">
@@ -85,7 +85,7 @@ const ProductGride = () => {
           </div>
           <button className="prodbtn">Buy Now</button>
         </div>
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl6} alt="Product 3" />
           <h3>Moisturizing shampoo</h3>
           <div className="paraprod">
@@ -94,7 +94,7 @@ const ProductGride = () => {
           </div>
           <button className="prodbtn">Buy Now</button>
         </div>
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl4} alt="Product 3" />
           <h3>Moisturizing conditioner </h3>
           <div className="paraprod">
@@ -104,7 +104,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
 
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl10} alt="Product 3" />
           <h3>CYSTEINE hair treatment </h3>
           <div className="paraprod">
@@ -113,7 +113,7 @@ const ProductGride = () => {
           </div>
           <button className="prodbtn">Buy Now</button>
         </div>
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl11} alt="Product 3" />
           <h3>BLUETOX hair repair treatment</h3>
           <div className="paraprod">
@@ -122,7 +122,7 @@ const ProductGride = () => {
           </div>
           <button className="prodbtn">Buy Now</button>
         </div>
-        <div class="product-item">
+        <div className="product-item">
           <img src={imgurl12} alt="Product 3" />
           <h3>Argan hair Mask </h3>
           <div className="paraprod">
