@@ -22,7 +22,7 @@ const ProductGride = () => {
       </div>
       <div class="product-grid">
         <div class="product-item">
-          <img src={imgurl3} alt="Product 3" />
+          <img src={imgurl3} alt="Product 3" loading="lazy" />
           <h3>Keratin bote-x keratin </h3>
           <div className="paraprod">
             <p>Mini kit 100 ml</p>
@@ -31,7 +31,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
         <div class="product-item">
-          <img src={imgurl8} alt="Product 3" />
+          <img src={imgurl8} alt="Product 3" loading="lazy" />
           <h3>Clarifying shampoo</h3>
           <div className="paraprod">
             <p>250 ml</p>
@@ -40,7 +40,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
         <div class="product-item">
-          <img src={imgurl9} alt="Product 3" />
+          <img src={imgurl9} alt="Product 3" loading="lazy" />
           <h3>Clarifying shampoo </h3>
           <div className="paraprod">
             <p>1000 ml</p>
@@ -49,7 +49,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
         <div class="product-item">
-          <img src={imgurl1} alt="Product 1" />
+          <img src={imgurl1} alt="Product 1" loading="lazy" />
           <h3>Keratin bote-x treatment</h3>
           <div className="paraprod">
             <p>250 ml</p>
@@ -58,7 +58,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
         <div class="product-item">
-          <img src={imgurl2} alt="Product 2" />
+          <img src={imgurl2} alt="Product 2" loading="lazy" />
           <h3>Keratin bote-x hair treatment</h3>
           <div className="paraprod">
             <p>1000 ml</p>
@@ -68,7 +68,7 @@ const ProductGride = () => {
         </div>
 
         <div class="product-item">
-          <img src={imgurl7} alt="Product 3" />
+          <img src={imgurl7} alt="Product 3" loading="lazy" />
           <h3>Moisturizing conditioner</h3>
           <div className="paraprod">
             <p>250 ml</p>
@@ -77,7 +77,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
         <div class="product-item">
-          <img src={imgurl5} alt="Product 3" />
+          <img src={imgurl5} alt="Product 3" loading="lazy" />
           <h3>Moisturizing shampoo</h3>
           <div className="paraprod">
             <p>250 ml</p>
@@ -86,7 +86,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
         <div class="product-item">
-          <img src={imgurl6} alt="Product 3" />
+          <img src={imgurl6} alt="Product 3" loading="lazy" />
           <h3>Moisturizing shampoo</h3>
           <div className="paraprod">
             <p>1000 ml</p>
@@ -95,7 +95,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
         <div class="product-item">
-          <img src={imgurl4} alt="Product 3" />
+          <img src={imgurl4} alt="Product 3" loading="lazy" />
           <h3>Moisturizing conditioner </h3>
           <div className="paraprod">
             <p>1000 ml</p>
@@ -105,7 +105,7 @@ const ProductGride = () => {
         </div>
 
         <div class="product-item">
-          <img src={imgurl10} alt="Product 3" />
+          <img src={imgurl10} alt="Product 3" loading="lazy" />
           <h3>CYSTEINE hair treatment </h3>
           <div className="paraprod">
             <p>1000 ml</p>
@@ -114,7 +114,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
         <div class="product-item">
-          <img src={imgurl11} alt="Product 3" />
+          <img src={imgurl11} alt="Product 3" loading="lazy" />
           <h3>BLUETOX hair repair treatment</h3>
           <div className="paraprod">
             <p>1000 ml</p>
@@ -123,7 +123,7 @@ const ProductGride = () => {
           <button className="prodbtn">Buy Now</button>
         </div>
         <div class="product-item">
-          <img src={imgurl12} alt="Product 3" />
+          <img src={imgurl12} alt="Product 3" loading="lazy" />
           <h3>Argan hair Mask </h3>
           <div className="paraprod">
             <p>200 ml </p>
