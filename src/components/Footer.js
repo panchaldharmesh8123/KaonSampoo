@@ -76,7 +76,7 @@ const Footer = () => {
         <div className="copyright">
           Copyright © 2024 By Brandrich Professional Cosmetics Pvt. Ltd.
           <br />
-          <a href="#d">Privacy Policy</a> | <a href="#d">Terms & Conditions</a>
+          <a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms & Conditions</a>
         </div>
       </div>
     </div>
