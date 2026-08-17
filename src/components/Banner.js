@@ -7,11 +7,11 @@ const Banner = () => {
     <div>
       <div class="container">
         <div class="left">
-          <img src={imgurl} alt="Cyber Monday Sale" />
+          <img src={imgurl} alt="Cyber Monday Sale" loading="lazy" />
         </div>
 
         <div class="right">
-          <img src={imgurl1} alt="Black Friday Sale" />
+          <img src={imgurl1} alt="Black Friday Sale" loading="lazy" />
         </div>
       </div>
     </div>
