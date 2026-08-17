@@ -5,12 +5,12 @@ import imgurl1 from "../images/3.jpeg";
 const Banner = () => {
   return (
     <div>
-      <div class="container">
-        <div class="left">
+      <div className="container">
+        <div className="left">
           <img src={imgurl} alt="Cyber Monday Sale" />
         </div>
 
-        <div class="right">
+        <div className="right">
           <img src={imgurl1} alt="Black Friday Sale" />
         </div>
       </div>
